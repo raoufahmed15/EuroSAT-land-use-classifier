@@ -1,5 +1,5 @@
 # EuroSA — مصنّف استخدامات الأراضي
-
+link live : https://eurosat-land-use-classifier-e2qmzpqqqmvezerpb6etmu.streamlit.app/
 تطبيق Streamlit يصنّف صور الأقمار الصناعية RGB إلى واحدة من فئات EuroSAT العشر. بُنيت الشبكة وتُدرّبت من الصفر باستخدام PyTorch، ثم تُستخدم الأوزان المحفوظة في التطبيق للتنبؤ بصورة واحدة أو لمجموعة صور.
 
 ## الروابط
